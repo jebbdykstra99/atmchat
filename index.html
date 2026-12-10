@@ -384,7 +384,7 @@
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage-compat.js"></script>
-  <script src="factory.js?v=15" data-site="site.json?v=4"></script>
+  <script src="factory.js?v=16" data-site="site.json?v=4"></script>
   <script src="factory-more.js?v=1" defer></script>
   <script src="gate.js?v=1" data-site="site.json?v=4"></script>
   <script type="module" src="https://cdn.jsdelivr.net/npm/emoji-picker-element@1/index.js"></script>
@@ -400,6 +400,8 @@
   body{padding-bottom:34px}
   .sidebar,.right-panel,.profile-overlay,.chat-overlay,.notif-overlay,.explore-overlay{bottom:34px!important}
   @media (max-width:900px){.legal-footer{display:block!important;transform:none!important}}
+  /* SubX cat link: visible keyboard focus ring on the always-dark desktop sidebar (matches boyfriendchat and behindtheblackwall). */
+  @media (min-width:901px){.subx-cat-link:focus-visible{outline:2px solid #fff!important;outline-offset:3px!important}}
 </style>
 </body>
 </html>
