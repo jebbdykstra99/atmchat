@@ -24,7 +24,7 @@
     "geolocationOptIn": true
   },
   "stories": {
-    "enabled": true,
+    "enabled": false,
     "maxSeconds": 15,
     "maxBytes": 8000000
   },
@@ -267,5 +267,73 @@
     "following": true,
     "notifs": true
   },
-  "minAge": 18
+  "minAge": 18,
+  "accountsOpen": true,
+  "heroImages": {
+    "interval": 7000,
+    "backsplash": "#0d2e22",
+    "scrim": "linear-gradient(180deg, rgba(13,46,34,.06) 0%, rgba(13,46,34,.04) 45%, rgba(13,46,34,.16) 75%, rgba(9,32,23,.34) 100%)",
+    "items": [
+      {
+        "id": "at01",
+        "src": "/assets/hero/at01-euro-banknotes-1200.webp",
+        "srcSm": "/assets/hero/at01-euro-banknotes-600.webp",
+        "fallback": "/assets/hero/at01-euro-banknotes-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 50%",
+        "alt": "A fanned pile of colorful euro banknotes on a white background.",
+        "credit": "Friedrich Haag",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:One_stands_out_002_2025_01_01.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "at02",
+        "src": "/assets/hero/at02-map-of-asia-1864-1200.webp",
+        "srcSm": "/assets/hero/at02-map-of-asia-1864-600.webp",
+        "fallback": "/assets/hero/at02-map-of-asia-1864-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 50%",
+        "alt": "An antique 1864 hand colored map of Asia with a decorative border.",
+        "credit": "Samuel Augustus Mitchell, via Geographicus",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1864_Mitchell_Map_of_Asia_-_Geographicus_-_Asia-mitchell-1864.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "at03",
+        "src": "/assets/hero/at03-map-of-europe-1864-1200.webp",
+        "srcSm": "/assets/hero/at03-map-of-europe-1864-600.webp",
+        "fallback": "/assets/hero/at03-map-of-europe-1864-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 50%",
+        "alt": "An antique 1864 hand colored map of Europe with a decorative border.",
+        "credit": "Samuel Augustus Mitchell, via Geographicus",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1864_Mitchell_Map_of_Europe_-_Geographicus_-_Europe-mitchell-1864.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "at04",
+        "src": "/assets/hero/at04-map-of-north-america-1864-1200.webp",
+        "srcSm": "/assets/hero/at04-map-of-north-america-1864-600.webp",
+        "fallback": "/assets/hero/at04-map-of-north-america-1864-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 45%",
+        "alt": "An antique 1864 hand colored map of North America with a decorative border.",
+        "credit": "Samuel Augustus Mitchell, via Geographicus",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1864_Mitchell_Map_of_North_America_-_Geographicus_-_NorthAmerica-mitchell-1864.jpg",
+        "modified": "cropped"
+      }
+    ]
+  }
 }
